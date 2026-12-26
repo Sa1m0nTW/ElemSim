@@ -7,6 +7,7 @@ C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.GeneratedMSBuildEdi
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.AssemblyInfoInputs.cache
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.AssemblyInfo.cs
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.csproj.CoreCompileInputs.cache
+C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.sourcelink.json
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.dll
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\refint\ElemSimUI.dll
 C:\Users\Saimon\ElemSimUI\obj\Debug\net8.0-windows\ElemSimUI.pdb
